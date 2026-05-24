@@ -1,0 +1,678 @@
+/* =====================
+   RESET & BASE
+   ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* =====================
+   NAVBAR
+   ===================== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  border-bottom: 1px solid #ddd;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+}
+
+.logo img {
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #00aa6c;
+}
+
+.nav-right {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.currency {
+  font-size: 14px;
+  color: #333;
+}
+
+.btn-signin {
+  border: 1px solid #333;
+  padding: 7px 16px;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.btn-signin:hover {
+  background: #f0f0f0;
+}
+
+/* =====================
+   HERO
+   ===================== */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.38), rgba(0,0,0,0.38)),
+    url('https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/0b/e9/52/tc-2026-banner-1.jpg?w=1200&h=-1&s=1')
+    center / cover no-repeat;
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  font-weight: bold;
+  margin-bottom: 22px;
+}
+
+.search-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.search-tabs span {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.search-tabs span.active,
+.search-tabs span:hover {
+  background: white;
+  color: #333;
+}
+
+.search-bar {
+  display: flex;
+  background: white;
+  border-radius: 30px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 540px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  padding: 14px 20px;
+  font-size: 15px;
+  flex: 1;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+.search-bar button {
+  background: #00aa6c;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+}
+
+.search-bar button:hover {
+  background: #009960;
+}
+
+/* =====================
+   AWARD BANNER (below hero)
+   ===================== */
+.award-banner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 32px;
+  background: #f7f7f7;
+  border-bottom: 1px solid #eee;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.award-banner img {
+  width: 160px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.award-banner-text .award-small {
+  font-size: 12px;
+  color: #00aa6c;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.award-banner-text h3 {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+/* =====================
+   BUTTONS
+   ===================== */
+.btn-green {
+  background: #00aa6c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-block;
+  font-family: Arial, sans-serif;
+}
+
+.btn-green:hover {
+  background: #009960;
+  color: white;
+}
+
+.btn-outline {
+  border: 2px solid #333;
+  color: #333;
+  padding: 9px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.btn-outline:hover {
+  background: #f0f0f0;
+}
+
+/* =====================
+   SECTIONS
+   ===================== */
+.section {
+  padding: 32px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.section p.sub {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 18px;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 0;
+}
+
+/* =====================
+   INTEREST TAGS
+   ===================== */
+.interest-tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  border: 1px solid #ddd;
+  border-radius: 24px;
+  padding: 9px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #333;
+  background: white;
+  display: inline-block;
+}
+
+.tag:hover {
+  border-color: #00aa6c;
+  color: #00aa6c;
+}
+
+/* =====================
+   CARDS
+   ===================== */
+.cards-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+  display: block;
+  color: #333;
+  background: white;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.13);
+}
+
+.card img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  display: block;
+  background: #eee;
+}
+
+.card-body {
+  padding: 10px 12px 12px;
+}
+
+.card-city {
+  font-size: 11px;
+  color: #666;
+  margin-bottom: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.card-title {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  line-height: 1.35;
+  color: #111;
+}
+
+.stars {
+  color: #00aa6c;
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.review-count {
+  color: #555;
+  font-size: 11px;
+}
+
+.card-price {
+  font-size: 12px;
+  color: #555;
+  margin-top: 2px;
+}
+
+.card-price span {
+  font-weight: bold;
+  color: #111;
+}
+
+/* =====================
+   FOUNDATION BANNER
+   ===================== */
+.foundation-banner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 28px 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.foundation-banner img {
+  width: 140px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.foundation-label {
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #00aa6c;
+  margin-bottom: 6px;
+}
+
+.foundation-text h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.foundation-text p {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+/* =====================
+   INSPIRATION GRID
+   ===================== */
+.inspiration-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.inspiration-card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  overflow: hidden;
+  display: block;
+  color: #333;
+  background: white;
+  transition: box-shadow 0.2s;
+}
+
+.inspiration-card:hover {
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+.insp-thumb {
+  height: 80px;
+  background: #f0f7f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+
+.inspiration-card p {
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.4;
+  color: #111;
+}
+
+/* =====================
+   ICONIC PLACES
+   ===================== */
+.places-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.place-pill {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 11px 14px;
+  font-size: 13px;
+  color: #333;
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: border-color 0.15s;
+}
+
+.place-pill:hover {
+  background: #fafafa;
+  border-color: #aaa;
+}
+
+.flag {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* =====================
+   WANDERER BANNER
+   ===================== */
+.wanderer-banner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 28px 32px;
+  background: #111;
+  color: white;
+}
+
+.wanderer-banner img {
+  width: 150px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.wanderer-label {
+  font-size: 11px;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.wanderer-text h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 6px;
+}
+
+.wanderer-text p {
+  font-size: 13px;
+  color: #ccc;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.btn-outline {
+  border: 2px solid white;
+  color: white;
+  padding: 9px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.btn-outline:hover {
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+/* =====================
+   AWARDS SECTION
+   ===================== */
+.awards-section {
+  background: #f7f7f7;
+  padding: 44px 24px;
+  text-align: center;
+}
+
+.awards-badge {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 14px;
+}
+
+.badge-circle {
+  width: 80px;
+  height: 80px;
+  background: #00aa6c;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+  font-size: 32px;
+}
+
+.awards-section h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.awards-section p {
+  font-size: 15px;
+  color: #555;
+  max-width: 500px;
+  margin: 0 auto 18px;
+  line-height: 1.5;
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+footer {
+  background: #111;
+  color: #ccc;
+  padding: 36px 24px 24px;
+  font-size: 13px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto 28px;
+}
+
+.footer-col h4 {
+  color: white;
+  margin-bottom: 12px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.footer-col a {
+  display: block;
+  color: #aaa;
+  margin-bottom: 7px;
+  font-size: 13px;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-logo {
+  display: block;
+  margin: 0 auto 16px;
+}
+
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 16px;
+  margin-bottom: 14px;
+}
+
+.footer-legal a {
+  color: #aaa;
+  font-size: 12px;
+}
+
+.footer-legal a:hover {
+  color: white;
+}
+
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 14px;
+  margin-bottom: 14px;
+}
+
+.footer-social a {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.footer-social a:hover {
+  color: white;
+}
+
+.footer-copy {
+  color: #666;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.footer-disclaimer {
+  color: #555;
+  font-size: 11px;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
